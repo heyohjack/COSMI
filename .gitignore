@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments & packaging
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# Experiment outputs and temporary files
+results/
+*.log
+.DS_Store
+Thumbs.db
